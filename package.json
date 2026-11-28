@@ -1,0 +1,1 @@
+{ "name": "streaks", "version": "1.0.0", "description": "Habit tracker with streaks, weekday schedules, completion rate and a 20 week heat map.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8813" }, "license": "MIT" }
